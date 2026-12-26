@@ -1,3 +1,9 @@
+allowBuilds:
+  '@prisma/client': set this to true or false
+  better-sqlite3: set this to true or false
+  core-js: set this to true or false
+  esbuild: set this to true or false
+
 onlyBuiltDependencies:
   - "@prisma/client"
   - better-sqlite3
@@ -7,10 +13,21 @@ onlyBuiltDependencies:
 
 overrides:
   "seroval": "^1.6.11"
-  "dompurify": "^3.4.17"
+  "dompurify": "^3.5.2"
   "shell-quote": "^1.11.0"
   "undici@7": "^7.30.1"
   "js-yaml@4": "^4.3.2"
   "nanoid@3": "^3.3.18"
   "brace-expansion@5": "^5.0.12"
   "launch-editor": "^2.14.2"
+  "convex-helpers": "0.1.136"
+  "postcss-selector-parser@6": "^6.1.6"
+  "parse5@8": "^8.1.1"
+  "semver@6": "^6.3.2"
+  "semver@7": "^7.8.6"
+  "glob": "^14.0.9"
+  "ws@8": "^8.23.4"
+  "source-map-js": "^1.3.0"
+  "browserslist": "^4.30.0"
+  "baseline-browser-mapping": "^2.11.46"
+  "fflate@0.4": "^0.4.9"

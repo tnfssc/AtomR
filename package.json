@@ -21,7 +21,7 @@
     "build-storybook": "storybook build"
   },
   "dependencies": {
-    "@convex-dev/better-auth": "0.12.5",
+    "@convex-dev/better-auth": "0.13.1",
     "@convex-dev/react-query": "0.1.0",
     "@posthog/react": "^1.10.3",
     "@storybook/react-vite": "^10.6.2",
@@ -36,10 +36,10 @@
     "@tanstack/react-start": "1.168.60",
     "@tanstack/router-plugin": "1.168.42",
     "@tanstack/store": "0.11.0",
-    "better-auth": "1.6.23",
+    "better-auth": "1.7.32",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
-    "convex": "^1.42.3",
+    "convex": "~1.48.0",
     "drizzle-orm": "^0.45.2",
     "lucide-react": "^1.25.0",
     "posthog-js": "^1.404.0",
@@ -70,7 +70,7 @@
     "jsdom": "^29.1.1",
     "nitro": "3.0.260610-beta",
     "typescript": "^7.0.2",
-    "vite": "^8.1.6",
+    "vite": "^8.4.6",
     "vitest": "^4.1.12"
   }
 }
